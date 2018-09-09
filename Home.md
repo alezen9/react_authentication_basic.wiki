@@ -1,1 +1,5 @@
-Welcome to the react_authentication_basic wiki!
+***
+
+Simple authentication using react+redux with node backend and mongoDB.
+
+***
